@@ -1,0 +1,17 @@
+{
+  "folders": [{"path":"C:/Users/Vaibhav/OneDrive/Desktop/BigNumberToolkit"}],
+  "settings": {"workbench.editor.enablePreview":false, "workbench.editor.wrapTabs":true},
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [{
+      "label":"Build and run BigNumberToolkit",
+      "type":"process",
+      "command":"cmd.exe",
+      "args":["/d","/c","Run.bat"],
+      "options":{"cwd":"${workspaceFolder}","env":{"PATH":"C:\\msys64\\ucrt64\\bin;${env:PATH}"}},
+      "group":{"kind":"build","isDefault":true},
+      "presentation":{"reveal":"always","focus":true,"clear":true,"panel":"dedicated"},
+      "problemMatcher":"$gcc"
+    }]
+  }
+}
